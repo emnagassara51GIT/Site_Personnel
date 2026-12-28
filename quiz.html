@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Informatique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quiz : Les bases de l'informatique</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="stages.html">Stages</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html" class="active">Quiz</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Testez vos connaissances !</h2>
+
+        <p>Répondez aux 10 questions suivantes.</p>
+
+        <form id="quizForm">
+
+            <section>
+                <h3>Question 1 : Que signifie HTML ?</h3>
+                <input type="radio" name="q1" value="a" required> HyperText Markup Language<br>
+                <input type="radio" name="q1" value="b"> HighText Machine Language<br>
+                <input type="radio" name="q1" value="c"> HyperText Modern Language<br>
+                <input type="radio" name="q1" value="d"> Home Tool Markup Language
+            </section>
+
+            <section>
+                <h3>Question 2 : Quel langage permet de styliser une page web ?</h3>
+                <input type="radio" name="q2" value="a" required> Python<br>
+                <input type="radio" name="q2" value="b"> CSS<br>
+                <input type="radio" name="q2" value="c"> SQL<br>
+                <input type="radio" name="q2" value="d"> Java
+            </section>
+
+            <section>
+                <h3>Question 3 : Quel langage permet de rendre une page web interactive ?</h3>
+                <input type="radio" name="q3" value="a" required> HTML<br>
+                <input type="radio" name="q3" value="b"> CSS<br>
+                <input type="radio" name="q3" value="c"> JavaScript<br>
+                <input type="radio" name="q3" value="d"> SQL
+            </section>
+
+            <section>
+                <h3>Question 4 : Que signifie CPU ?</h3>
+                <input type="radio" name="q4" value="a" required> Central Processing Unit<br>
+                <input type="radio" name="q4" value="b"> Computer Personal Unit<br>
+                <input type="radio" name="q4" value="c"> Central Program Utility<br>
+                <input type="radio" name="q4" value="d"> Control Processing User
+            </section>
+
+            <section>
+                <h3>Question 5 : Quel logiciel permet de naviguer sur Internet ?</h3>
+                <input type="radio" name="q5" value="a" required> Excel<br>
+                <input type="radio" name="q5" value="b"> Google Chrome<br>
+                <input type="radio" name="q5" value="c"> Photoshop<br>
+                <input type="radio" name="q5" value="d"> Word
+            </section>
+
+            <section>
+                <h3>Question 6 : Quel langage est utilisé pour les bases de données ?</h3>
+                <input type="radio" name="q6" value="a" required> CSS<br>
+                <input type="radio" name="q6" value="b"> HTML<br>
+                <input type="radio" name="q6" value="c"> SQL<br>
+                <input type="radio" name="q6" value="d"> JavaScript
+            </section>
+
+            <section>
+                <h3>Question 7 : Que signifie RAM ?</h3>
+                <input type="radio" name="q7" value="a" required> Read Access Memory<br>
+                <input type="radio" name="q7" value="b"> Random Access Memory<br>
+                <input type="radio" name="q7" value="c"> Run All Memory<br>
+                <input type="radio" name="q7" value="d"> Random Application Machine
+            </section>
+
+            <section>
+                <h3>Question 8 : Quel élément permet de stocker les données ?</h3>
+                <input type="radio" name="q8" value="a" required> Clavier<br>
+                <input type="radio" name="q8" value="b"> Souris<br>
+                <input type="radio" name="q8" value="c"> Disque dur<br>
+                <input type="radio" name="q8" value="d"> Écran
+            </section>
+
+            <section>
+                <h3>Question 9 : Quel logiciel est utilisé pour écrire du code ?</h3>
+                <input type="radio" name="q9" value="a" required> Visual Studio Code<br>
+                <input type="radio" name="q9" value="b"> Calculator<br>
+                <input type="radio" name="q9" value="c"> Paint<br>
+                <input type="radio" name="q9" value="d"> PowerPoint
+            </section>
+
+            <section>
+                <h3>Question 10 : Quel symbole termine une instruction en JavaScript ?</h3>
+                <input type="radio" name="q10" value="a" required> ,<br>
+                <input type="radio" name="q10" value="b"> :<br>
+                <input type="radio" name="q10" value="c"> ;<br>
+                <input type="radio" name="q10" value="d"> .
+            </section>
+
+            <button type="submit">Valider mes réponses</button>
+
+        </form>
+
+        <div id="resultat"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Mon Site Personnel</p>
+    </footer>
+
+    <script src="quiz.js"></script>
+
+</body>
+</html>

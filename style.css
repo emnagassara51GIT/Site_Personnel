@@ -1,0 +1,403 @@
+
+/* ============================= */
+/* DEBUT : STYLE GENERAL */
+/* ============================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+    color: #34495e;
+    margin: 0;
+    font-size: 17px;
+}
+
+main {
+    width: 88%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* ============================= */
+/* FIN : STYLE GENERAL */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : HEADER */
+/* ============================= */
+
+header {
+    background-color: #243b53;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 10px;
+}
+
+/* ============================= */
+/* FIN : HEADER */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : MENU DE NAVIGATION */
+/* ============================= */
+
+nav {
+    background-color: #dceaf2;
+    padding: 18px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: white;
+    color: #243b53;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Couleur du bouton de la page actuelle */
+
+nav a.active {
+    background-color: #243b53;
+    color: white;
+}
+
+nav a:hover {
+    background-color: #547c9b;
+    color: white;
+}
+
+/* ============================= */
+/* FIN : MENU */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : CONTENU ET SECTIONS */
+/* ============================= */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(36, 59, 83, 0.08);
+}
+
+h2 {
+    color: #243b53;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #547c9b;
+    font-size: 21px;
+}
+
+h4 {
+    color: #34495e;
+    font-size: 18px;
+}
+
+p, li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+/* ============================= */
+/* FIN : CONTENU ET SECTIONS */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : IMAGES */
+/* ============================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* ============================= */
+/* FIN : IMAGES */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : PAGE ACCUEIL */
+/* ============================= */
+
+.home-section {
+    min-height: 300px;
+}
+
+.home-section img {
+    width: 230px;
+    float: left;
+    margin-right: 30px;
+    margin-bottom: 15px;
+}
+
+/* ============================= */
+/* FIN : PAGE ACCUEIL */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : COMPETENCES */
+/* ============================= */
+
+.skills-container {
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.skills-box {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #dceaf2;
+    border-radius: 10px;
+}
+
+.skills-box h3 {
+    text-align: center;
+    background-color: #dceaf2;
+    color: #243b53;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.skills-box h4 {
+    color: #547c9b;
+}
+
+.skills-box li {
+    font-size: 16px;
+}
+
+/* ============================= */
+/* FIN : COMPETENCES */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : STAGES */
+/* ============================= */
+
+.stage-card {
+    border-left: 5px solid #547c9b;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.stage-card h3 {
+    color: #243b53;
+    margin-top: 0;
+}
+
+.stage-content {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.stage-content img {
+    width: 220px;
+    object-fit: cover;
+}
+
+.stage-details {
+    flex: 1;
+}
+
+.stage-details p {
+    margin: 8px 0;
+}
+
+/* ============================= */
+/* FIN : STAGES */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : QUIZ */
+/* ============================= */
+
+#quizForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.quiz-question {
+    background-color: white;
+    border: 1px solid #dceaf2;
+    border-left: 5px solid #547c9b;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.quiz-question h3 {
+    color: #243b53;
+    margin-top: 0;
+}
+
+.quiz-question label {
+    display: block;
+    padding: 9px;
+    margin: 5px 0;
+    background-color: #f4f7fa;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quiz-question label:hover {
+    background-color: #dceaf2;
+}
+
+/* Garder les boutons radio à leur taille normale */
+
+.quiz-question input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 8px;
+}
+
+#resultat {
+    background-color: #dceaf2;
+    color: #243b53;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* ============================= */
+/* FIN : QUIZ */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : FORMULAIRES */
+/* ============================= */
+
+input:not([type="radio"]), textarea {
+    display: block;
+    width: 95%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #b9cbd8;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #243b53;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #547c9b;
+}
+
+/* ============================= */
+/* FIN : FORMULAIRES */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : FOOTER */
+/* ============================= */
+
+footer {
+    background-color: #243b53;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* ============================= */
+/* FIN : FOOTER */
+/* ============================= */
+
+
+/* ============================= */
+/* DEBUT : PETITS ECRANS */
+/* ============================= */
+
+@media (max-width: 700px) {
+
+    main {
+        width: 92%;
+    }
+
+    .skills-container {
+        flex-direction: column;
+    }
+
+    .stage-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stage-content img {
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 10px 13px;
+    }
+
+    .home-section img {
+        float: none;
+        display: block;
+        margin: 10px auto;
+    }
+}
+
+/* ============================= */
+/* FIN : PETITS ECRANS */
+/* ============================= */
+
+/* DEBUT : IMAGES DES PASSIONS */
+
+/* DEBUT : IMAGES DES PASSIONS */
+
+.passions-page main section img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    margin: 10px;
+}
+
+/* FIN : IMAGES DES PASSIONS */
